@@ -1,0 +1,15 @@
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\accounts\register.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\appointments\available_slots.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\appointments\manage_bookings.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\appointments\manage_slots.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\appointments\student_bookings.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\dashboard\advisor_dashboard.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\dashboard\hod_dashboard.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\dashboard\office_dashboard.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\dashboard\principal_dashboard.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\student_requests\advisor_requests_list.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\student_requests\hod_requests_list.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\student_requests\office_requests_list.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\student_requests\principal_requests_list.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\student_requests\request_detail.html
+c:/Users/ASUS/OneDrive/Desktop/mini/Project1/templates\student_requests\update_status.html
